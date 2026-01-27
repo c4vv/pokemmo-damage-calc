@@ -633,7 +633,20 @@ var BERRIES = {
     'Wiki Berry': { t: 'Rock', p: 80 },
     'Yache Berry': { t: 'Ice', p: 80 }
 };
-exports.ITEMS = [[], RBY, GSC, ADV, DPP, BW, XY, SM, SS, SV];
+//Add TM's which can be used for Fling 130 BP to the BW set which contains all items which are used in Gen 5.
+var MMO = BW.concat(
+    'TM - Explosion',
+    'TM - Overheat',
+    'TM - Hyper Beam',
+    'TM - Draco Meteor',
+    'TM - Leaf Storm',
+    'TM - Giga Impact',
+    'TM - Focus Punch',
+    'TM - Skull Bash',
+    'TM - Selfdestruct',
+)
+// Patch:  Replaced `BW` with `MMO` to keep the rest of the generation logic in tact.
+exports.ITEMS = [[], RBY, GSC, ADV, DPP, MMO, XY, SM, SS, SV];
 var Items = (function () {
     function Items(gen) {
         this.gen = gen;

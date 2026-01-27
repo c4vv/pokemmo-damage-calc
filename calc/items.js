@@ -118,6 +118,20 @@ function getBerryResistType(berry) {
     }
 }
 exports.getBerryResistType = getBerryResistType;
+var FLING_130 = new Set([
+    'TM - Explosion',
+    'TM - Overheat',
+    'TM - Hyper Beam',
+    'TM - Draco Meteor',
+    'TM - Leaf Storm',
+    'TM - Giga Impact',
+    'TM - Focus Punch',
+    'TM - Skull Bash',
+    'TM - Selfdestruct',
+    'Iron Ball',
+    'TR43',
+    'TR71',
+]);
 var FLING_120 = new Set([
     'TR24',
     'TR28',
@@ -133,23 +147,7 @@ var FLING_120 = new Set([
 var FLING_100 = new Set([
     'Hard Stone',
     'Room Service',
-    'Claw Fossil',
-    'Dome Fossil',
-    'Helix Fossil',
-    'Old Amber',
-    'Root Fossil',
-    'Armor Fossil',
-    'Old Amber',
-    'Fossilized Bird',
-    'Fossilized Dino',
-    'Fossilized Drake',
-    'Fossilized Fish',
-    'Plume Fossil',
-    'Jaw Fossil',
-    'Cover Fossil',
-    'Sail Fossil',
     'Rare Bone',
-    'Skull Fossil',
     'TR10',
     'TR31',
     'TR75',
@@ -157,6 +155,7 @@ var FLING_100 = new Set([
 var FLING_90 = new Set([
     'Deep Sea Tooth',
     'Thick Club',
+    'Grip Claw',
     'TR02',
     'TR04',
     'TR05',
@@ -176,12 +175,12 @@ var FLING_90 = new Set([
 ]);
 var FLING_85 = new Set(['TR01', 'TR41', 'TR62', 'TR93', 'TR97', 'TR98']);
 var FLING_80 = new Set([
-    'Assault Vest',
     'Blunder Policy',
     'Chipped Pot',
     'Cracked Pot',
     'Reinforced Boots',
     'Heavy-Duty Boots',
+    'Safety Goggles',
     'Weakness Policy',
     'Quick Claw',
     'Dawn Stone',
@@ -234,6 +233,7 @@ var FLING_60 = new Set([
     'Lustrous Orb',
     'Macho Brace',
     'Rocky Helmet',
+    'Smoke Ball',
     'Stick',
     'Utility Umbrella',
     'Terrain Extender',
@@ -274,6 +274,7 @@ var FLING_30 = new Set([
     'Thunder Stone',
     'Up-Grade',
     'Water Stone',
+    'Ever Stone',
     'Berry Juice',
     'Black Sludge',
     'Prism Scale',
@@ -283,10 +284,18 @@ var FLING_30 = new Set([
     'Eject Button',
     'Snowball',
     'Bottle Cap',
+    'Big Nugget',
+    'Nugget',
+    'Shell Bell',
+    'Cleanse Tag',
+    'Loaded Dice',
 ]);
 var FLING_10 = new Set([
+    'Assault Vest',
     'Air Balloon',
+    'Big Root',
     'Berry Sweet',
+    'Bright Powder',
     'Choice Band',
     'Choice Scarf',
     'Choice Specs',
@@ -371,7 +380,7 @@ var FLING_10 = new Set([
 function getFlingPower(item) {
     if (!item)
         return 0;
-    if (['Big Nugget', 'Iron Ball', 'TR43', 'TR71'].includes(item))
+    if (FLING_130.has(item))
         return 130;
     if (FLING_120.has(item))
         return 85;
