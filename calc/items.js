@@ -129,6 +129,7 @@ var FLING_130 = new Set([
     'TM - Skull Bash',
     'TM - Selfdestruct',
     'Iron Ball',
+    'Big Nugget',
     'TR43',
     'TR71',
 ]);
@@ -284,7 +285,6 @@ var FLING_30 = new Set([
     'Eject Button',
     'Snowball',
     'Bottle Cap',
-    'Big Nugget',
     'Nugget',
     'Shell Bell',
     'Cleanse Tag',
