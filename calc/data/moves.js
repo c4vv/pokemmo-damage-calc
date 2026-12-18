@@ -1736,7 +1736,7 @@ var MMO_PATCH = {
     "Ice Beam": { bp: 90 },
     Incinerate: { bp: 60 },
     "Leaf Storm": { bp: 130 },
-    "Leech Life": { bp: 80 ),
+    "Leech Life": { bp: 80 },
     Lick: { bp: 30 },
     "Low Sweep": { bp: 65 },
     "Meteor Mash": { bp: 90 },
